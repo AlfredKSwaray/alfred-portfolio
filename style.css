@@ -1,0 +1,139 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f5f5f5;
+}
+
+/* NAV */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  background: white;
+}
+
+.navbar nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: black;
+}
+
+.contact-btn {
+  background: black;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: #eaeaea;
+}
+
+.hero h1 {
+  font-size: 32px;
+}
+
+.hero-buttons button {
+  margin: 10px;
+  padding: 10px 20px;
+}
+
+/* ABOUT */
+.about {
+  display: flex;
+  justify-content: space-between;
+  padding: 80px;
+}
+
+.about img {
+  width: 250px;
+  border-radius: 10px;
+}
+
+/* SKILLS */
+.skills {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 60px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.skill {
+  background: white;
+  color: black;
+  padding: 20px;
+}
+
+/* PROJECTS */
+.projects {
+  padding: 60px;
+  text-align: center;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: black;
+  color: white;
+  padding: 40px;
+}
+
+/* EXPERIENCE */
+.experience {
+  padding: 60px;
+}
+
+/* BLOG */
+.blog {
+  padding: 60px;
+  text-align: center;
+}
+
+.blog-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.blog-card {
+  background: white;
+  padding: 30px;
+}
+
+/* CONTACT */
+.contact {
+  padding: 60px;
+  text-align: center;
+}
+
+form {
+  max-width: 400px;
+  margin: auto;
+}
+
+input, textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+/* FOOTER */
+footer {
+  background: #1e293b;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
